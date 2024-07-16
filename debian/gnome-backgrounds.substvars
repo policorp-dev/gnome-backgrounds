@@ -1,0 +1,6 @@
+gnome:Version=44~
+gnome:UpstreamVersion=44~
+gnome:NextVersion=45~
+gnome:NextUpstreamVersion=45~
+misc:Depends=
+misc:Pre-Depends=

@@ -1,0 +1,92 @@
+[
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "",
+    "file": "meson-internal__test",
+    "output": "test"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "/usr/local/bin/meson test --no-rebuild --print-errorlogs",
+    "file": "all",
+    "output": "meson-internal__test"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "",
+    "file": "meson-internal__benchmark",
+    "output": "benchmark"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "/usr/local/bin/meson test --benchmark --logbase benchmarklog --num-processes=1 --no-rebuild",
+    "file": "all",
+    "output": "meson-internal__benchmark"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "",
+    "file": "meson-internal__install",
+    "output": "install"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "/usr/local/bin/meson install --no-rebuild",
+    "file": "PHONY",
+    "output": "meson-internal__install"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "",
+    "file": "meson-internal__dist",
+    "output": "dist"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "/usr/local/bin/meson dist",
+    "file": "PHONY",
+    "output": "meson-internal__dist"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "",
+    "file": "meson-internal__uninstall",
+    "output": "uninstall"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "/usr/local/bin/meson --internal uninstall",
+    "file": "PHONY",
+    "output": "meson-internal__uninstall"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "",
+    "file": "meson-test-prereq",
+    "output": "all"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "",
+    "file": "meson-internal__clean",
+    "output": "clean"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "/usr/bin/ninja -t clean",
+    "file": "PHONY",
+    "output": "meson-internal__clean"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "/usr/local/bin/meson --internal regenerate /home/johnny/Documents/newest/gnome-backgrounds /home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "file": "../meson.build",
+    "output": "build.ninja"
+  },
+  {
+    "directory": "/home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "command": "/usr/local/bin/meson --internal regenerate /home/johnny/Documents/newest/gnome-backgrounds /home/johnny/Documents/newest/gnome-backgrounds/debian",
+    "file": "PHONY",
+    "output": "reconfigure"
+  }
+]
