@@ -1,3 +1,9 @@
+gnome-backgrounds (44.0.Policorp-5) stable; urgency=medium
+
+  * Adicionado novos wallpapers Policorp
+
+ -- Edson Juliano Drosdeck <edson@polidorp.com.br>  Fri, 19 Jul 2024 16:44:26 -0300
+
 gnome-backgrounds (44.0.Policorp-4) stable; urgency=medium
 
   * Removido  policorp-bg05 a policorp-bg08
