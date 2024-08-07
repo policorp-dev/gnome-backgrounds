@@ -1,3 +1,9 @@
+gnome-backgrounds (44.0.Policorp-6) stable; urgency=medium
+
+  * Add Policorp wallpaper to default theme
+
+ -- Edson Juliano Drosdeck <edson@polidorp.com.br>  Wed, 07 Aug 2024 22:23:24 +0000
+
 gnome-backgrounds (44.0.Policorp-5) stable; urgency=medium
 
   * Adicionado novos wallpapers Policorp
