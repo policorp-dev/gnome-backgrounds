@@ -1,16 +1,13 @@
 Source: gnome-backgrounds
 Section: gnome
 Priority: optional
-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Uploaders: Jeremy Bícha <jbicha@ubuntu.com>, Michael Biebl <biebl@debian.org>, Sebastien Bacher <seb128@debian.org>
+Maintainer: Edson Juliano Drosdeck <edson@policorp.com.br>
 X-DH-Compat: 14
 Build-Depends: debhelper (>= 13.17),
                libglib2.0-dev,
                meson (>= 0.41.0)
 Rules-Requires-Root: no
 Standards-Version: 4.7.0
-Vcs-Browser: https://salsa.debian.org/gnome-team/gnome-backgrounds
-Vcs-Git: https://salsa.debian.org/gnome-team/gnome-backgrounds.git
 
 Package: gnome-backgrounds
 Architecture: all
