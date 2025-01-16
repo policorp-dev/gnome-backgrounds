@@ -1,5 +1,5 @@
 project('gnome-backgrounds',
-  version: '44.0',
+  version: '47.0',
   meson_version: '>= 0.50.0'
 )
 
