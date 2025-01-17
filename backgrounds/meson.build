@@ -3,8 +3,6 @@ dataconf.set('BACKGROUNDDIR', backgrounddir)
 dataconf.set('datadir', datadir)
 
 backgrounds = [
-  'adwaita-d.jxl',
-  'adwaita-l.jxl',
   'amber-d.jxl',
   'amber-l.jxl',
   'policorp-default.svg',
@@ -56,7 +54,6 @@ backgrounds = [
 install_data(backgrounds, install_dir: backgrounddir)
 
 foreach metadata : [
-  'adwaita.xml',
   'amber.xml',
   'blobs.xml',
   'drool.xml',
