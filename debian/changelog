@@ -1,4 +1,4 @@
-gnome-backgrounds (50.Policorp-2) UNRELEASED; urgency=medium
+gnome-backgrounds (50.Policorp-2) stable; urgency=medium
 
   * Aumentado versao do pacote para evitar versao debian
 
