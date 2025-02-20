@@ -2,7 +2,7 @@
 <!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
 <wallpapers>
   <wallpaper deleted="false">
-    <name>Default Background</name>
+    <name>002 Policorp</name>
     <filename>@BACKGROUNDDIR@/policorp-bg01.jpg</filename>
     <filename-dark>@BACKGROUNDDIR@/policorp-bg02.jpg</filename-dark>
     <options>zoom</options>
